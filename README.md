@@ -13,7 +13,8 @@
   <a href="https://nimbusrecomp.org/textbook/"><b>Read it online</b></a> ·
   <a href="TNRP-Declassified-Recomp-Survival-Guide.pdf"><b>PDF</b></a> ·
   <a href="TNRP-Declassified-Recomp-Survival-Guide.md"><b>Markdown</b></a> ·
-  <a href="https://nimbusrecomp.org/">nimbusrecomp.org</a>
+  <a href="https://nimbusrecomp.org/">nimbusrecomp.org</a> ·
+  <a href="#translations">Translations</a>
 </p>
 
 ---
@@ -31,6 +32,18 @@ Every chapter was written from the project's code and records. When a chapter gi
 | **[Web reader](https://nimbusrecomp.org/textbook/)** | Reading in a browser: a page-turning book with two-page spreads on desktop, one page at a time with swipe on phones, a one-page reading view, folding code listings, contents and full-text search |
 | **[PDF](TNRP-Declassified-Recomp-Survival-Guide.pdf)** | Reading offline and printing: 211 pages with the cover, contents, page numbers and bookmarks for every part and chapter |
 | **[Markdown](TNRP-Declassified-Recomp-Survival-Guide.md)** | AI assistants, search and text tools: the whole book in one file, with headings, tables and every code listing as a fenced block |
+
+## Translations
+
+The whole book is also available in five more languages. Each translation keeps every code listing, file path, product name and number exactly as in the English edition. The online reader has a language selector in its top bar.
+
+| Language | Web reader | PDF | Markdown | README |
+|---|---|---|---|---|
+| 🇧🇷 Português (Brasil) | [Read online](https://nimbusrecomp.org/textbook/pt-br/) | [PDF](translations/pt-br/TNRP-Declassified-Recomp-Survival-Guide-pt-br.pdf) | [Markdown](translations/pt-br/TNRP-Declassified-Recomp-Survival-Guide-pt-br.md) | [README](translations/pt-br/README.md) |
+| 🇪🇸 Español | [Read online](https://nimbusrecomp.org/textbook/es/) | [PDF](translations/es/TNRP-Declassified-Recomp-Survival-Guide-es.pdf) | [Markdown](translations/es/TNRP-Declassified-Recomp-Survival-Guide-es.md) | [README](translations/es/README.md) |
+| 🇫🇷 Français | [Read online](https://nimbusrecomp.org/textbook/fr/) | [PDF](translations/fr/TNRP-Declassified-Recomp-Survival-Guide-fr.pdf) | [Markdown](translations/fr/TNRP-Declassified-Recomp-Survival-Guide-fr.md) | [README](translations/fr/README.md) |
+| 🇯🇵 日本語 | [Read online](https://nimbusrecomp.org/textbook/ja/) | [PDF](translations/ja/TNRP-Declassified-Recomp-Survival-Guide-ja.pdf) | [Markdown](translations/ja/TNRP-Declassified-Recomp-Survival-Guide-ja.md) | [README](translations/ja/README.md) |
+| 🇨🇳 简体中文 | [Read online](https://nimbusrecomp.org/textbook/zh-cn/) | [PDF](translations/zh-cn/TNRP-Declassified-Recomp-Survival-Guide-zh-cn.pdf) | [Markdown](translations/zh-cn/TNRP-Declassified-Recomp-Survival-Guide-zh-cn.md) | [README](translations/zh-cn/README.md) |
 
 ## Contents
 
@@ -75,3 +88,7 @@ Every chapter has the same skeleton, so you can find the same kind of material i
 TNRP's Declassified Recomp Survival Guide. First edition, December 2026. © 2026 The Nimbus Recompilation Project.
 
 Game titles named in this book are trademarks of their respective owners. This book and the project are not affiliated with or endorsed by them. No game data is included or distributed.
+
+## License
+
+See [LICENSE](LICENSE).
