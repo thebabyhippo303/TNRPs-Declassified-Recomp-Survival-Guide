@@ -1,2 +1,77 @@
-# TNRPs-Declassified-Recomp-Survival-Guide
-A free engineering textbook on static recompilation across GameCube, GBA, PSP, and PS2—with real benchmarks and reusable reference code.
+<p align="center">
+  <img src="assets/cover.jpg" width="300" alt="TNRP's Declassified Recomp Survival Guide, cover">
+</p>
+
+<h1 align="center">TNRP's Declassified Recomp Survival Guide</h1>
+
+<p align="center">
+  <b>A free textbook on static recompilation, written from the code and records of The Nimbus Recompilation Project.</b><br>
+  First edition · December 2026 · 10 chapters · 211 pages
+</p>
+
+<p align="center">
+  <a href="https://nimbusrecomp.org/textbook/"><b>Read it online</b></a> ·
+  <a href="TNRP-Declassified-Recomp-Survival-Guide.pdf"><b>PDF</b></a> ·
+  <a href="TNRP-Declassified-Recomp-Survival-Guide.md"><b>Markdown</b></a> ·
+  <a href="https://nimbusrecomp.org/">nimbusrecomp.org</a>
+</p>
+
+---
+
+## What this book is
+
+This book collects what The Nimbus Recompilation Project (TNRP) learned while turning console games into native programs. The games come from four consoles (GameCube, Game Boy Advance, PSP and PlayStation 2), and they all run on one shared engine: one renderer, one host per console and one launcher, on Linux, Windows and Android. Each game's own code is lifted ahead of time into native code and issues typed commands straight into that renderer. Nothing is emulated.
+
+Every chapter was written from the project's code and records. When a chapter gives a number, it was measured on one of the project's own games, and the chapter says what was measured and on what. When it prints code, the code is unchanged and its file and line numbers are given.
+
+## Three ways to read it
+
+| Edition | Best for |
+|---|---|
+| **[Web reader](https://nimbusrecomp.org/textbook/)** | Reading in a browser: a page-turning book with two-page spreads on desktop, one page at a time with swipe on phones, a one-page reading view, folding code listings, contents and full-text search |
+| **[PDF](TNRP-Declassified-Recomp-Survival-Guide.pdf)** | Reading offline and printing: 211 pages with the cover, contents, page numbers and bookmarks for every part and chapter |
+| **[Markdown](TNRP-Declassified-Recomp-Survival-Guide.md)** | AI assistants, search and text tools: the whole book in one file, with headings, tables and every code listing as a fenced block |
+
+## Contents
+
+### Part I · Foundations
+Why recompile at all, and the one rule that decides whether a port is fast: nothing emulated.
+
+1. **Why Static Recompilation: What a Native Game Can Be.** What a native game on a shared engine gains: 24 games on three platforms, cross-play online, multiplayer modes the games never had, mods, texture packs built from the game itself, and speed past the emulator it started behind.
+2. **Leave the Box Behind: Why a Recompiled Emulator Runs Slow.** Lifting the CPU is necessary and nowhere near sufficient. Where the frame time goes when the console's hardware comes along, and how the direct, native way gets it back.
+
+### Part II · Bringing a Game Up
+From a disc or ROM to a native core that fights, then to a fast core with no shader stutter.
+
+3. **From Disc to First Playable Fight.** The Nimbus Lifter's route on all four consoles: intake, the executable, imports and gaps, lifting and building, and the first real fight.
+4. **Speeding Up a Lifted Core.** Measure first, fix the architecture, add fast paths, hand-write natives where the profile says to, and finish with PGO and BOLT, without losing a single bit of exactness.
+5. **Zero Shader Stutter.** Every GPU pipeline a game can need is built before frame 1: content-independent boot sets, fast shader rows, a first-open pass and a four-device harvest.
+
+### Part III · Look and Sound
+HD texture packs built from the game itself, and the audio and movies that go with it.
+
+6. **How to Make HD Texture Packs.** Enumerate every texture statically, capture alpha before upscaling, build 4x masters, then five packs in GPU formats.
+7. **Sound and Movies.** Sound that is identical on a PC and a phone: each console's audio reproduced exactly in integer arithmetic on virtual time, audio as part of determinism and every save state, the right decoder chosen by a tool, and HD frames swapped into the game's own movies.
+
+### Part IV · Shipping
+Online play across platforms, releases that never break older games, and one engine released as several apps.
+
+8. **Taking a Recompiled Game Online.** Deterministic native code is all online play needs: input lockstep for the console games, GGPO-style rollback for the standalone GBA apps, bit-identical x86-64 and arm64, Quick Match start states, link cables and ad hoc wireless carried online, and hunting the desyncs that slip through.
+9. **Shipping Without Breaking Older Games.** Adding a game without moving any released one: register it in one commit, keep its behaviour behind its own id, prove the old games unchanged by playing them, and run a release chain that refuses anything it can't tie to the frozen source.
+10. **From One App to Three.** Standalone apps from one source tree: a row per app, a generator, side-by-side installs, and every app online on the same infrastructure.
+
+## How each chapter is built
+
+Every chapter has the same skeleton, so you can find the same kind of material in the same place:
+
+- a chapter map and a diagram;
+- the sections that teach the method;
+- **Gotchas That Cost Real Hours**: the mistakes that cost the project time, with where each one happened;
+- **What You Can Copy Right Away**: the ideas to take to your own project;
+- reference code, printed line by line with its file path and line numbers.
+
+## Notice
+
+TNRP's Declassified Recomp Survival Guide. First edition, December 2026. © 2026 The Nimbus Recompilation Project.
+
+Game titles named in this book are trademarks of their respective owners. This book and the project are not affiliated with or endorsed by them. No game data is included or distributed.
