@@ -1,0 +1,205 @@
+local_time	family	build	phase	isa	evidence	sha_prefix
+2026-10-21 07:03:45	Generator	v3	—	—	ELF	14e94938fec6
+2026-10-21 07:25:04	Generator	pgogen	—	—	ELF	f22935635909
+2026-10-21 08:05:45	Generator	pgo	—	—	ELF	80ee31498afa
+2026-10-21 08:35:37	Generator	restrict	—	—	ELF	19241c73d30e
+2026-10-21 10:17:40	Generator	opt3plain	—	—	ELF	21085f734adc
+2026-10-21 10:45:22	Generator	opt2plain	—	—	ELF	c9db4ee5d58d
+2026-10-21 11:01:38	Generator	dcxgen	—	—	ELF	a9290d1c0c94
+2026-10-21 11:56:59	Generator	dcxpgo	—	—	ELF	46902bad4104
+2026-10-21 12:23:34	Generator	dcx	—	—	ELF	486a349e0c71
+2026-10-21 12:26:55	Generator	opt4plain	—	—	ELF	754ce1aa8446
+2026-10-21 12:35:29	Generator	opt4bplain	—	—	ELF	b119a787d5ad
+2026-10-21 12:41:24	Generator	opt4gen	—	—	ELF	bfc0712e2230
+2026-10-21 12:52:15	Generator	opt4	—	—	ELF	eca80c0f06d9
+2026-10-21 13:22:58	Generator	opt4b	—	—	ELF	7140d425bb2f
+2026-10-21 13:47:34	Generator	opt5gen	—	—	ELF	0b403ece51a0
+2026-10-21 14:10:02	Generator	opt5	—	—	ELF	ffe315b2c4b0
+2026-10-21 16:45:58	Generator	cg2plain	—	—	error	
+2026-10-21 16:50:39	Generator	opt5plain	—	—	ELF	28b651374ff5
+2026-10-21 17:02:47	Generator	cg3plain	—	—	ELF	15f394b17209
+2026-10-21 17:37:53	Generator	cg3gen	—	—	ELF	caf456f2aebc
+2026-10-21 17:59:16	Generator	cg3	—	—	ELF	0489763e0ebd
+2026-10-21 18:57:08	Generator	cg4gen	—	—	partial log	
+2026-10-21 21:16:40	Generator	cg5gen	—	—	ELF	f601619c30b7
+2026-10-21 21:32:53	Generator	cg5	—	—	ELF	cc0a889c1188
+2026-10-21 21:41:58	Generator	cg6	—	—	ELF	4b400b8fe428
+2026-10-21 22:08:15	Generator	cg7gen	—	—	ELF	ae35aff2fb30
+2026-10-21 22:29:38	Generator	cg7	—	—	ELF	04187b4d4fa0
+2026-10-21 23:37:42	Generator	cg8gen	—	—	ELF	f0ffb2c93bcb
+2026-10-21 23:41:00	Generator	cg7fmplain	—	—	ELF	fde8fb4e374d
+2026-10-22 00:02:13	Generator	cg8	—	—	ELF	a34f08144827
+2026-10-22 00:17:56	Generator	cg9gen	—	—	ELF	3ec1e9b8840b
+2026-10-22 00:33:59	Generator	cg9	—	—	ELF	df6e1da6fa57
+2026-10-22 00:53:51	Generator	cg10gen	—	—	ELF	5cbe5548c5a4
+2026-10-22 01:05:30	Generator	cg10	—	—	partial log	
+2026-10-22 01:50:27	Generator	cg11gen	—	—	ELF	3c6a110a02d2
+2026-10-22 02:06:57	Generator	cg11	—	—	ELF	b75eb5aa359b
+2026-10-22 02:24:32	Generator	llvmgen	—	—	ELF	fb20381a17e9
+2026-10-22 02:44:37	Generator	llvm	—	—	ELF	58a45bf619a6
+2026-10-22 02:36:17	LLVM	profile-core	gen	v3	compile	
+2026-10-22 03:32:42	LLVM	cplus-fast-gen	gen	v3	ELF	ac42081aba8a
+2026-10-22 04:12:30	LLVM	cplus-plain	plain	v3	compile	
+2026-10-22 04:18:33	LLVM	cplus-pgo	use	v3	ELF	3215832eaacc
+2026-10-22 06:23:22	LLVM	c12s-gen	gen	v3	compile	
+2026-10-22 07:00:05	LLVM	c12s-pgo	use	v3	compile	
+2026-10-22 07:12:17	LLVM	c14s-pgo	use	v3	ELF	41d9dc5a6f67
+2026-10-22 09:11:24	LLVM	c15-check	plain	v3	compile	
+2026-10-22 11:56:30	LLVM	c15-t1	use	v3	compile	
+2026-10-22 12:05:58	LLVM	c15-t3b16k	use	v3	compile	
+2026-10-22 17:47:31	LLVM	dg-baseg	use	v3	compile	
+2026-10-22 18:32:45	LLVM	c15-gen	gen	v3	compile	
+2026-10-22 20:23:54	LLVM	c15-cs-prefix	csgen	v3	compile	
+2026-10-22 21:55:42	LLVM	c15-fp	use	v3	ELF	182dcf8bba6c
+2026-10-22 22:13:27	LLVM	c15-cs	csgen	v3	ELF	67bd0138ed17
+2026-10-22 23:19:37	LLVM	c15-o2	use	v3	ELF	e5fbcd90f94b
+2026-10-22 23:43:58	LLVM	c15-o3	use	v3	ELF	631fcd23e79d
+2026-10-23 01:27:35	LLVM	c15-base-failed-avx	use	v2	compile	
+2026-10-23 01:31:53	LLVM	c15-base	use	v2	ELF	dd39144481ed
+2026-10-23 13:19:01	LLVM	c16x-nomem	use	v3	compile	
+2026-10-23 13:41:01	LLVM	c16x-base	use	v3	compile	
+2026-10-23 14:05:57	LLVM	c16x-lean	use	v3	compile	
+2026-10-23 14:36:28	LLVM	c16x-stk	use	v3	compile	
+2026-10-23 14:56:30	LLVM	c16x-nosplit	use	v3	compile	
+2026-10-23 14:56:47	LLVM	c16x-all	use	v3	compile	
+2026-10-23 15:24:56	LLVM	c16p-base	plain	v3	compile	
+2026-10-23 15:54:18	LLVM	c16x-nocs	use	v3	compile	
+2026-10-23 16:13:15	LLVM	rcheck-nosplit16	use	v3	compile	
+2026-10-23 16:27:03	LLVM	c16p-gxb	plain	v3	compile	
+2026-10-23 16:38:04	LLVM	c16p-gxn	plain	v3	compile	
+2026-10-23 16:43:03	LLVM	c16x-g1	use	v3	compile	
+2026-10-23 17:15:28	LLVM	c16x-cov	use	v3	compile	
+2026-10-23 17:27:42	LLVM	c16p-all2	plain	v3	compile	
+2026-10-23 18:32:08	LLVM	c16p-stk	plain	v3	compile	
+2026-10-23 18:52:23	LLVM	c16p-bridge	plain	v3	compile	
+2026-10-23 19:06:26	LLVM	c16p-gp12	plain	v3	compile	
+2026-10-23 20:21:17	LLVM	c16p-all3	plain	v3	compile	
+2026-10-23 20:27:48	LLVM	c16p-gpp	plain	v3	compile	
+2026-10-23 20:58:56	LLVM	c16p-inl	plain	v3	compile	
+2026-10-23 21:38:28	LLVM	c16r1-gen	gen	v3	compile	
+2026-10-23 21:57:14	LLVM	c16p-gpp2	plain	v3	compile	
+2026-10-23 22:13:34	LLVM	c16p-gi	plain	v3	compile	
+2026-10-23 22:14:44	LLVM	c16p-why	plain	v3	compile	
+2026-10-23 22:30:24	LLVM	c16r1-cs	csgen	v3	compile	
+2026-10-23 22:48:43	LLVM	c16p-inl2	plain	v3	compile	
+2026-10-23 23:22:08	LLVM	c16p-dg0g	plain	v3	compile	
+2026-10-23 23:33:18	LLVM	c16p-gk	plain	v3	compile	
+2026-10-23 23:59:09	LLVM	c16p-dge.cg15bad	plain	v3	compile	
+2026-10-24 00:02:16	LLVM	c16p-gm	plain	v3	compile	
+2026-10-24 00:02:26	LLVM	c16p-gh	plain	v3	compile	
+2026-10-24 00:03:27	LLVM	c16p-c16n-rv	plain	v3	link hash	a4a965eec6ce
+2026-10-24 00:16:01	LLVM	c16p-c16n-ix	plain	v3	link hash	a2a4eb5397cd
+2026-10-24 00:39:49	LLVM	c16p-dge1	plain	v3	compile	
+2026-10-24 01:02:27	LLVM	c16p-c16n-heap	plain	v3	link hash	5414b2f46b33
+2026-10-24 01:06:11	LLVM	c16p-c16n	plain	v3	link hash	1aa1ae8d999d
+2026-10-24 01:25:42	LLVM	c16p-gpp2-mom	plain	v3	compile	
+2026-10-24 01:46:07	LLVM	c16p-gmi	plain	v3	compile	
+2026-10-24 01:57:03	LLVM	c16p-dgb1	plain	v3	compile	
+2026-10-24 02:16:13	LLVM	c16p-gmd	plain	v3	compile	
+2026-10-24 02:33:39	LLVM	c16p-why3	plain	v3	compile	
+2026-10-24 02:39:11	LLVM	c16p-c16r	plain	v3	link hash	39c31841989d
+2026-10-24 02:39:47	LLVM	c16p-gmid	plain	v3	compile	
+2026-10-24 02:46:07	LLVM	c16p-gmb	plain	v3	compile	
+2026-10-24 02:46:21	LLVM	c16p-whyb	plain	v3	compile	
+2026-10-24 03:03:38	LLVM	c16p-whyx	plain	v3	compile	
+2026-10-24 03:29:04	LLVM	c16p-gmid2	plain	v3	compile	
+2026-10-24 03:44:18	LLVM	c16p-gmx	plain	v3	compile	
+2026-10-24 03:47:52	LLVM	c16p-c16f	plain	v3	compile	
+2026-10-24 04:11:40	LLVM	c16p-fin	plain	v3	compile	
+2026-10-24 04:21:14	LLVM	c16rel-gen	gen	v3	compile	
+2026-10-24 04:59:14	LLVM	c17-d12	plain	v3	compile	
+2026-10-24 05:02:09	LLVM	c16p-c17e	plain	v3	compile	
+2026-10-24 05:09:32	LLVM	c17-cs	plain	v3	link hash	d3b3899d8fd6
+2026-10-24 05:14:23	LLVM	c17-g1	plain	v3	compile	
+2026-10-24 05:20:29	LLVM	c16p-c17e2	plain	v3	compile	
+2026-10-24 05:44:14	LLVM	c17-cp	plain	v3	link hash	44bfd69e3a6a
+2026-10-24 05:44:21	LLVM	c16p-c17e3	plain	v3	compile	
+2026-10-24 05:59:29	LLVM	c17-zf	plain	v3	link hash	b729fba3b2d6
+2026-10-24 05:59:38	LLVM	c17-cg1	plain	v3	compile	
+2026-10-24 06:07:19	LLVM	c17-cg3	plain	v3	compile	
+2026-10-24 06:49:02	LLVM	c16rel-cs	csgen	v3	compile	
+2026-10-24 07:14:19	LLVM	c16rel-ir	use	v3	compile	
+2026-10-24 08:15:30	LLVM	c16rel	use	v3	compile	
+2026-10-24 08:47:02	LLVM	c16p-c17e4	plain	v3	compile	
+2026-10-24 09:16:01	LLVM	c17-bca	plain	v3	link hash	989530f132c9
+2026-10-24 09:35:53	LLVM	c16p-c17e5	plain	v3	compile	
+2026-10-24 10:02:05	LLVM	c17-cgallm	plain	v3	gate failed	
+2026-10-24 10:31:41	LLVM	c17-l	plain	v3	link hash	598ded15d558
+2026-10-24 10:32:07	LLVM	c17-cg1m	plain	v3	linked	
+2026-10-24 11:10:20	LLVM	c17-bl	plain	v3	link hash	9b9ea3588411
+2026-10-24 11:18:58	LLVM	c17-cg2m	plain	v3	compile	
+2026-10-24 11:44:19	LLVM	c16p-c17e6	plain	v3	compile	
+2026-10-24 11:47:14	LLVM	c17-cgall2m	plain	v3	linked	
+2026-10-24 12:14:14	LLVM	c17int-ni	plain	v3	linked	
+2026-10-24 12:17:46	LLVM	c17-lt	plain	v3	link hash	4af9518dcae2
+2026-10-24 12:24:24	LLVM	c16p-c17e6b	plain	v3	compile	
+2026-10-24 12:36:01	LLVM	c17int-all2	plain	v3	error	
+2026-10-24 12:42:51	LLVM	c17int-all2m	plain	v3	linked	
+2026-10-24 13:01:28	LLVM	c17-qm	plain	v3	link hash	9d4d21e3da5b
+2026-10-24 13:22:02	LLVM	c17-q	plain	v3	link hash	11468c44ef46
+2026-10-24 13:24:06	LLVM	c16ns	use	v3	compile	
+2026-10-24 13:38:31	LLVM	c17-gm	plain	v3	link hash	b04f3a22ba32
+2026-10-24 13:45:27	LLVM	c17hyc	plain	v3	compile	
+2026-10-24 13:52:11	LLVM	c17-bone	plain	v3	link hash	3482cb42754b
+2026-10-24 13:55:03	LLVM	c17rel-gen	gen	v3	compile	
+2026-10-24 14:02:28	LLVM	c18n	plain	v3	compile	
+2026-10-24 14:03:13	LLVM	c18am	plain	v3	linked	
+2026-10-24 14:10:36	LLVM	c17hyc2	plain	v3	compile	
+2026-10-24 14:25:43	LLVM	c18tc	plain	v3	compile	
+2026-10-24 14:28:46	LLVM	c18bm	plain	v3	compile	
+2026-10-24 15:14:40	LLVM	c18bd	plain	v3	linked	
+2026-10-24 15:21:51	LLVM	c18td	plain	v3	linked	
+2026-10-24 15:28:54	LLVM	c18id	plain	v3	linked	
+2026-10-24 16:43:24	LLVM	c17rel	use	v3	compile	
+2026-10-24 18:01:06	LLVM	c18i-ncpu	plain	v3	compile	
+2026-10-24 18:13:58	LLVM	c18i-ncpu2	plain	v3	compile	
+2026-10-24 19:26:58	LLVM	c18p1	plain	v3	compile	
+2026-10-24 23:07:01	LLVM	c18p2	plain	v3	compile	
+2026-10-25 00:32:35	LLVM	c18p3	plain	v3	compile	
+2026-10-25 02:00:32	LLVM	c18p4	plain	v3	compile	
+2026-10-25 07:45:59	LLVM	c18p4-census3	plain	v3	compile	
+2026-10-25 09:01:21	LLVM	c17-base	use	v2	compile	
+2026-10-26 00:42:39	LLVM	c18s1	plain	v3	compile	
+2026-10-26 01:45:31	LLVM	c18d1	plain	v3	compile	
+2026-10-26 02:29:49	LLVM	c18d2	plain	v3	compile	
+2026-10-26 03:27:46	LLVM	c18d3	plain	v3	compile	
+2026-10-26 03:54:19	LLVM	c18d4	plain	v3	compile	
+2026-10-26 04:00:29	LLVM	c18d5	plain	v3	compile	
+2026-10-26 04:07:43	LLVM	c18d6	plain	v3	compile	
+2026-10-26 05:30:20	LLVM	c18d7	plain	v3	compile	
+2026-10-26 05:42:35	LLVM	c18d8	plain	v3	compile	
+2026-10-26 06:13:08	LLVM	c18d9	plain	v3	compile	
+2026-10-26 06:18:14	LLVM	c18d10	plain	v3	compile	
+2026-10-26 06:34:36	LLVM	c18d11	plain	v3	compile	
+2026-10-26 06:49:21	LLVM	c18d12	plain	v3	compile	
+2026-10-26 07:06:35	LLVM	c18d13	plain	v3	ELF	6c763375224d
+2026-10-26 08:05:53	LLVM	c18d14	plain	v3	compile	
+2026-10-26 08:23:02	LLVM	c18rel-gen	gen	v3	compile	
+2026-10-26 09:51:30	LLVM	c18rel	use	v3	compile	
+2026-10-26 11:07:16	LLVM	c18rel3-gen	gen	v3	compile	
+2026-10-26 12:40:30	LLVM	c18rel3	use	v3	compile	
+2026-10-26 12:41:00	LLVM	c18rel3-base	use	v2	compile	
+2026-10-26 15:07:05	LLVM	c18rel3cs-cs	csgen	v3	compile	
+2026-10-26 16:51:14	LLVM	c18rel3cs	use	v3	compile	
+2026-10-27 04:04:43	LLVM	c18e1p	plain	v3	ELF	0f771cac7af2
+2026-10-27 04:11:51	LLVM	c18e1q	plain	v3	compile	
+2026-10-27 04:17:52	LLVM	c18d7q	plain	v3	compile	
+2026-10-27 04:29:07	LLVM	c18rel4-gen	gen	v3	compile	
+2026-10-27 04:52:13	LLVM	c18e1v2t	plain	v2	compile	
+2026-10-27 04:57:27	LLVM	c18e1bv2	plain	v2	compile	
+2026-10-27 05:08:52	LLVM	c18e1bv2b	plain	v2	compile	
+2026-10-27 05:46:38	LLVM	c18e1b-ptest	use	v2	compile	
+2026-10-27 06:37:37	LLVM	c18rel4-cs	csgen	v3	compile	
+2026-10-27 07:57:10	LLVM	c18rel4	use	v3	compile	
+2026-10-27 11:18:05	LLVM	c18rel4-base	use	v2	ELF	f70172976626
+2026-10-27 20:35:42	LLVM	c18f1p	plain	v3	compile	
+2026-10-27 23:21:47	LLVM	c18g1p	plain	v3	ELF	aa2be749245b
+2026-10-28 01:49:01	LLVM	c18h1p	plain	v3	ELF	a40497ac11cc
+2026-10-28 23:21:08	LLVM	c18i1p	plain	v3	ELF	ab58f7c9b2b2
+2026-10-29 00:44:32	LLVM	c18j1p	plain	v3	ELF	773a45e43361
+2026-10-29 02:02:08	LLVM	c18k1p	plain	v3	ELF	7d0fa150ae96
+2026-10-29 03:14:41	LLVM	c18l1p	plain	v3	ELF	c2724aea718e
+2026-10-29 04:48:25	LLVM	c18m1p	plain	v3	ELF	4316191a5994
+2026-10-29 05:15:23	LLVM	c18n1p	plain	v3	ELF	acfdc84cd128
+2026-10-29 06:12:24	LLVM	c19b-gen	gen	v3	compile	
+2026-10-29 06:45:00	LLVM	c19b	use	v3	ELF	0b088df6cf75

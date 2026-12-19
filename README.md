@@ -14,7 +14,9 @@
   <a href="TNRP-Declassified-Recomp-Survival-Guide.pdf"><b>PDF</b></a> ·
   <a href="TNRP-Declassified-Recomp-Survival-Guide.md"><b>Markdown</b></a> ·
   <a href="https://nimbusrecomp.org/">nimbusrecomp.org</a> ·
-  <a href="#translations">Translations</a>
+  <a href="recomp-survival-guide-audio-tour.mp3"><b>Audio tour</b></a> ·
+  <a href="#translations">Translations</a> ·
+  <a href="#the-other-volumes">Other volumes</a>
 </p>
 
 ---
@@ -25,13 +27,14 @@ This book collects what The Nimbus Recompilation Project (TNRP) learned while tu
 
 Every chapter was written from the project's code and records. When a chapter gives a number, it was measured on one of the project's own games, and the chapter says what was measured and on what. When it prints code, the code is unchanged and its file and line numbers are given.
 
-## Three ways to read it
+## Ways to read it
 
 | Edition | Best for |
 |---|---|
 | **[Web reader](https://nimbusrecomp.org/textbook/)** | Reading in a browser: a page-turning book with two-page spreads on desktop, one page at a time with swipe on phones, a one-page reading view, folding code listings, contents and full-text search |
 | **[PDF](TNRP-Declassified-Recomp-Survival-Guide.pdf)** | Reading offline and printing: 211 pages with the cover, contents, page numbers and bookmarks for every part and chapter |
 | **[Markdown](TNRP-Declassified-Recomp-Survival-Guide.md)** | AI assistants, search and text tools: the whole book in one file, with headings, tables and every code listing as a fenced block |
+| **[Audio tour](recomp-survival-guide-audio-tour.mp3)** | Listening: a spoken tour of the book (MP3) |
 
 ## Translations
 
@@ -44,6 +47,16 @@ The whole book is also available in five more languages. Each translation keeps 
 | 🇫🇷 Français | [Read online](https://nimbusrecomp.org/textbook/fr/) | [PDF](translations/fr/TNRP-Declassified-Recomp-Survival-Guide-fr.pdf) | [Markdown](translations/fr/TNRP-Declassified-Recomp-Survival-Guide-fr.md) | [README](translations/fr/README.md) |
 | 🇯🇵 日本語 | [Read online](https://nimbusrecomp.org/textbook/ja/) | [PDF](translations/ja/TNRP-Declassified-Recomp-Survival-Guide-ja.pdf) | [Markdown](translations/ja/TNRP-Declassified-Recomp-Survival-Guide-ja.md) | [README](translations/ja/README.md) |
 | 🇨🇳 简体中文 | [Read online](https://nimbusrecomp.org/textbook/zh-cn/) | [PDF](translations/zh-cn/TNRP-Declassified-Recomp-Survival-Guide-zh-cn.pdf) | [Markdown](translations/zh-cn/TNRP-Declassified-Recomp-Survival-Guide-zh-cn.md) | [README](translations/zh-cn/README.md) |
+
+## The other volumes
+
+The series continues in `volumes/`. Each volume has its own folder with every edition it was published in.
+
+| Volume | Web reader | PDF | Markdown | Offline reader | Field lab | Audio tour |
+|---|---|---|---|---|---|---|
+| **02 · [The PSP Porting Handbook](volumes/02-psp-porting-handbook/README.md)** | [Read online](https://nimbusrecomp.org/psp-handbook/) | [PDF](volumes/02-psp-porting-handbook/TNRP-Declassified-The-PSP-Porting-Handbook.pdf) | [Markdown](volumes/02-psp-porting-handbook/TNRP-Declassified-The-PSP-Porting-Handbook.md) | [zip](volumes/02-psp-porting-handbook/TNRP-Declassified-The-PSP-Porting-Handbook-Offline.zip) | [Field lab](volumes/02-psp-porting-handbook/field-lab/README.md) | [MP3](volumes/02-psp-porting-handbook/in-other-hands.mp3) |
+| **03 · [Hybrid Core Architecture](volumes/03-hybrid-core-architecture/README.md)** | [Read online](https://nimbusrecomp.org/hybrid-core-architecture/) | [PDF](volumes/03-hybrid-core-architecture/TNRP-Declassified-Hybrid-Core-Architecture.pdf) | [Markdown](volumes/03-hybrid-core-architecture/TNRP-Declassified-Hybrid-Core-Architecture.md) | [zip](volumes/03-hybrid-core-architecture/TNRP-Declassified-Hybrid-Core-Architecture-Offline.zip) | [Field lab](volumes/03-hybrid-core-architecture/field-lab/README.md) | [MP3](volumes/03-hybrid-core-architecture/two-ways-through-one-address.mp3) |
+| **04 · [The GameCube Porting Handbook](volumes/04-gamecube-porting-handbook/README.md)** | [Read online](https://nimbusrecomp.org/gamecube-handbook/) | not made | [Markdown](volumes/04-gamecube-porting-handbook/TNRP-Declassified-The-GameCube-Porting-Handbook.md) | online only | in the chapters | [MP3](volumes/04-gamecube-porting-handbook/ten-discs-one-stack.mp3) |
 
 ## Contents
 
